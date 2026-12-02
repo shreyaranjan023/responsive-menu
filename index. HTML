@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Patna Restaurant - Menu</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Patna Restaurant</h1>
+  <p>Best taste of Patna, now easy to read on phone</p>
+</header>
+
+<main>
+  <h2>Our Menu</h2>
+
+  <table class="menu">
+    <thead>
+      <tr><th>Dish</th><th>Price</th><th>Type</th><th>Description</th></tr>
+    </thead>
+    <tbody>
+      <tr><td data-label="Dish">Litti Chokha</td><td data-label="Price">Rs 120</td><td data-label="Type">Veg</td><td data-label="Description">Bihar special with ghee</td></tr>
+      <tr><td data-label="Dish">Chicken Curry</td><td data-label="Price">Rs 220</td><td data-label="Type">Non-Veg</td><td data-label="Description">Spicy home style curry</td></tr>
+      <tr><td data-label="Dish">Paneer Do Pyaza</td><td data-label="Price">Rs 180</td><td data-label="Type">Veg</td><td data-label="Description">Soft paneer with onion gravy</td></tr>
+    </tbody>
+  </table>
+</main>
+
+</body>
+</html>
